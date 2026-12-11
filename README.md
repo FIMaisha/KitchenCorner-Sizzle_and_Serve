@@ -25,23 +25,12 @@ A C-based terminal cooking game where players prepare dishes by selecting the co
 6. Complete 10 orders to win.
 7. You have 3 hearts. Incorrect answers cost one heart.
 
-## ▶️ How to Run
-
-Compile:
-```bash
-gcc kitchen_craze.c -o kitchen_craze
-```
-
-Run on Windows:
-```bash
-kitchen_craze.exe
-```
 
 ## 📂 Project Structure
 ```text
-Kitchen-Craze/
+KitchenCorner-Sizzle_and_Serve/
 │
-├── kitchen_craze.c
+├── kitchen_corner.c
 └── README.md
 ```
 
