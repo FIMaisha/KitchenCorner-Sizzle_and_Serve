@@ -4,7 +4,6 @@
 #include <stdlib.h>    //dynamic memory allocation,rand(),free()
 #include <string.h>
 #include <time.h>
-#include <windows.h>
 
 #define RESET  "\033[0m"  //font reset to default
 #define BOLD "\033[1m"
@@ -163,8 +162,6 @@ void Display(int hearts, int score, char *msg)
 
 int main()
 {
-    SetConsoleOutputCP(CP_UTF8);
-    SetConsoleCP(CP_UTF8);
 
     char userinput[50];
     char msg[150] = HINT_TEXT;
